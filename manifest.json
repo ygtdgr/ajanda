@@ -1,6 +1,6 @@
 {
   "id": "/", "name": "YGT OPS Ajanda", "short_name": "Ajanda", "lang": "tr",
-  "description": "Kafe müdürünün cep defteri",
+  "description": "Mağazan için cep defteri",
   "start_url": "./", "scope": "./", "display": "standalone", "orientation": "portrait",
   "background_color": "#d30303", "theme_color": "#d30303",
   "icons": [
